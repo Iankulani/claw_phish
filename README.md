@@ -91,5 +91,4 @@ python claw_phish.py
 ```
 
 # Star History
-
 ![Star History](https://shieldcn.dev/chart/github/stars/Iankulani/claw_phish.svg?theme=violet)
