@@ -1,7 +1,5 @@
 # claw_phish
 
-
-
 <div align="center">
 
 <img width="360" height="360" alt="clawfish" src="https://github.com/user-attachments/assets/5626d077-2a3f-47ef-a3d2-7135617e8d68" />
