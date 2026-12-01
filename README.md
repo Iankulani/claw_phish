@@ -25,7 +25,7 @@ Claw Phish is a social engineering security software concept designed to support
 
 Claw Phish is designed to support communication through Discord, Telegram, Slack, Google Chat, and a dedicated web application. These integrations provide users with flexible ways to interact with the platform, submit supported commands, review security assessment results, and coordinate cybersecurity activities from their preferred communication channels.
 
-1. Multi-Platform Command Interface
+# 1. Multi-Platform Command Interface
 
 Claw Phish aims to simplify cybersecurity workflows by providing a unified command interface across multiple communication platforms. Authorized users can interact with the software through supported commands on Discord, Telegram, Slack, Google Chat, and the web application.
 
@@ -33,7 +33,7 @@ The platform can organize commands into categories, provide usage instructions, 
 
 Administrators can configure access permissions, manage approved users, and maintain records of commands executed through the platform.
 
-2. Social Engineering Security Research
+# 2. Social Engineering Security Research
 
 Claw Phish focuses on helping cybersecurity professionals understand how social engineering techniques influence human behavior and contribute to security incidents. The platform can support authorized phishing simulations, security awareness exercises, and controlled experiments designed to evaluate organizational readiness.
 
@@ -41,7 +41,7 @@ Security teams can use these exercises to identify weaknesses in employee awaren
 
 All simulations should operate within approved environments, use authorized participants, and avoid collecting real credentials or sensitive personal information.
 
-3. Security Operations Center Integration
+# 3. Security Operations Center Integration
 
 Claw Phish can complement Security Operations Center (SOC) workflows by organizing assessment activities and presenting relevant security information through a centralized interface.
 
@@ -49,7 +49,7 @@ Potential capabilities include security event summaries, incident documentation,
 
 When integrated with authorized monitoring systems, Claw Phish can help security teams connect social engineering assessments with broader incident response and security awareness programs.
 
-4. Authorized Penetration Testing and Cybersecurity Drills
+# 4. Authorized Penetration Testing and Cybersecurity Drills
 
 The platform can support approved penetration-testing engagements and organizational cybersecurity drills. Security professionals can use it to coordinate assessment schedules, document findings, track remediation activities, and evaluate defensive procedures.
 
@@ -65,7 +65,7 @@ Reports may include simulation participation, suspicious-message reporting rates
 
 Role-based access controls can help ensure that assessment information is available only to authorized personnel.
 
-6. Security, Access Control, and Responsible Use
+# 6. Security, Access Control, and Responsible Use
 
 Security is an essential consideration throughout the Claw Phish architecture. Recommended safeguards include multi-factor authentication, role-based permissions, encrypted communications, audit logging, rate limiting, and secure storage of configuration data.
 
@@ -85,8 +85,6 @@ Its focus on multi-platform communication, controlled simulations, reporting, an
 git clone https://github.com/Iankulani/claw_phish.git
 cd claw_phish
 ```
-
-
 # How to run
 
 ```bash
